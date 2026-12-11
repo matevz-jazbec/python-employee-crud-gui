@@ -49,7 +49,7 @@ CREATE TABLE empDetails (
 
 ### 4. Configure the database connection
 
-In VS Code, create a file named `.env` in the project root (the same folder as `employee_crud_app.py`).
+In VS Code, create a file named `.env` in the project root.
 
 Copy the following settings into `.env`:
 
