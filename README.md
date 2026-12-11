@@ -57,7 +57,7 @@ CREATE TABLE empDetails (
 
 ### 4. Configure the database connection
 
-Using a plain-text editor, create a file named `.env` in the extracted project folder.
+Create a file named `.env` in the extracted project folder.
 
 Copy the following settings into `.env`:
 
