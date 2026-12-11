@@ -4,6 +4,8 @@ A Python desktop app for managing employee records. You can add an employee, loo
 
 I built this as a personal project to learn how to connect a Tkinter interface to a MySQL database.
 
+<img src="docs/employee-crud.webp" alt="Employee CRUD App showing record 102 in the form alongside the employee list" width="600">
+
 ## Setup
 
 You need Python 3 with Tkinter and a running MySQL server. Run the terminal commands from the project folder. On Windows, use `python` instead of `python3`.
