@@ -6,11 +6,11 @@ I built this as a personal project to learn how to connect a Tkinter interface t
 
 ## Features
 
-- Insert – Add a new employee record.
-- Update – Update an employee’s name or department.
-- Fetch – Retrieve an employee record by ID.
-- Delete – Delete an employee record by ID.
-- Reset – Clear all input fields without affecting stored records.
+- Insert - Add a new employee record.
+- Update - Update an employee’s name or department.
+- Fetch - Retrieve an employee record by ID.
+- Delete - Delete an employee record by ID.
+- Reset - Clear all input fields without affecting stored records.
 
 <img src="docs/employee-crud.webp" alt="Employee CRUD App showing record 102 in the form alongside the employee list" width="600">
 
@@ -82,10 +82,8 @@ python3 employee_crud_app.py
 
 The new database starts empty. To add your first employee, enter:
 
-| Field | Value |
-| --- | --- |
-| Employee ID | 101 |
-| Employee Name | Ana Novak |
-| Employee Dept | Sales |
+- Employee ID - 101
+- Employee Name - Ana Novak
+- Employee Dept - Sales
 
 Click Insert. The record appears in the list. Enter `101` and click Fetch to load it back into the form.
