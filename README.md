@@ -34,11 +34,13 @@ Open a terminal in the extracted project folder.
 
 On Windows, use `python` instead of `python3` in terminal commands.
 
-Run the following command to install the Python packages listed in `requirements.txt`. The app uses these packages to connect to MySQL and read settings from `.env`.
+Run the following command to install the Python dependencies listed in `requirements.txt`. The app uses `mysql-connector-python` to connect to MySQL and `python-dotenv` to read settings from `.env`.
 
 ```
 python3 -m pip install -r requirements.txt
 ```
+
+If both packages are already installed for the Python version you use to run the app, you can skip this step.
 
 ### 3. Create the database
 
