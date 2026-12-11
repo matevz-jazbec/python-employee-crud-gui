@@ -18,9 +18,9 @@ Before you start, make sure you have:
 
 ### 1. Download the project
 
-[Download ZIP](https://github.com/matevz-jazbec/python-employee-crud-gui/archive/refs/heads/main.zip) and extract it. Open a terminal in the folder containing `requirements.txt`.
+On GitHub, click **Code → Download ZIP** and extract the ZIP file.
 
-In VS Code, choose **File → Open Folder** to open that folder, then **Terminal → New Terminal**.
+In VS Code, choose **File → Open Folder** and open the extracted folder containing `requirements.txt`. Then choose **Terminal → New Terminal**.
 
 ### 2. Install the Python packages
 
@@ -47,11 +47,11 @@ CREATE TABLE empDetails (
 );
 ```
 
-### 4. Configure the connection
+### 4. Configure the database connection
 
-In your downloaded project folder, open [`.env.example`](.env.example) in your editor. Use **File → Save As** to save a copy named `.env` in the same folder as `employee_crud_app.py`.
+In VS Code, create a file named `.env` in the project root (the same folder as `employee_crud_app.py`).
 
-In `.env`, replace `your_user` and `your_password` with your MySQL username and password, then save the file. Leave the host and database name as shown below.
+Copy the following settings into `.env`:
 
 ```text
 DB_HOST=localhost
@@ -59,6 +59,8 @@ DB_USER=your_user
 DB_PASSWD=your_password
 DB_DATABASE=employee
 ```
+
+Replace `your_user` and `your_password` with your MySQL username and password, then save the file.
 
 ## Run the application
 
