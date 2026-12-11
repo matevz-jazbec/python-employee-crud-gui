@@ -36,7 +36,7 @@ On Windows, use `python` instead of `python3` in terminal commands.
 
 Run the following command to install the Python packages listed in `requirements.txt`. The app uses these packages to connect to MySQL and read settings from `.env`.
 
-```bash
+```
 python3 -m pip install -r requirements.txt
 ```
 
@@ -44,7 +44,7 @@ python3 -m pip install -r requirements.txt
 
 Connect to your MySQL server using any MySQL client, such as MySQL Workbench. Run the following SQL:
 
-```sql
+```
 CREATE DATABASE employee;
 USE employee;
 
@@ -74,7 +74,7 @@ Replace `your_user` and `your_password` with your MySQL username and password, t
 
 Make sure MySQL Server is running. From the extracted project folder, run:
 
-```bash
+```
 python3 employee_crud_app.py
 ```
 
