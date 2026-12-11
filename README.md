@@ -82,8 +82,31 @@ python3 employee_crud_app.py
 
 The new database starts empty. To add your first employee, enter:
 
-- Employee ID - 101
-- Employee Name - Ana Novak
-- Employee Dept - Sales
+<table>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Employee ID</td>
+      <td>101</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td>Employee Name</td>
+      <td>Ana Novak</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td>Employee Dept</td>
+      <td>Sales</td>
+    </tr>
+  </tbody>
+</table>
 
 Click Insert. The record appears in the list. Enter `101` and click Fetch to load it back into the form.
