@@ -30,7 +30,7 @@ On GitHub, click Code → Download ZIP and extract the ZIP file.
 
 ### 2. Install the Python packages
 
-Open a terminal in the extracted project folder. This is the project root.
+Open a terminal in the extracted project folder.
 
 On Windows, use `python` instead of `python3` in terminal commands.
 
@@ -57,7 +57,7 @@ CREATE TABLE empDetails (
 
 ### 4. Configure the database connection
 
-Create a plain text file named `.env` in the project root.
+Using a plain-text editor, create a file named `.env` in the extracted project folder.
 
 Copy the following settings into `.env`:
 
@@ -72,7 +72,7 @@ Replace `your_user` and `your_password` with your MySQL username and password, t
 
 ## Run the application
 
-Make sure MySQL Server is running. In your terminal, run the following command from the project root:
+Make sure MySQL Server is running. From the extracted project folder, run:
 
 ```bash
 python3 employee_crud_app.py
