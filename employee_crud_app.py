@@ -1,8 +1,7 @@
 """Employee CRUD App with Tkinter and MySQL."""
 
 # --- Import required libraries ---
-from tkinter import *
-from tkinter import messagebox
+from tkinter import Button, Entry, Frame, Label, Listbox, Tk, messagebox
 import mysql.connector
 from dotenv import load_dotenv
 import os
@@ -99,7 +98,7 @@ def get_data():
         db_connection = get_db_connection()
         cursor = db_connection.cursor()
 
-        sql = "SELECT * FROM empDetails WHERE empID = %s"
+        sql = "SELECT empName, empDept FROM empDetails WHERE empID = %s"
         val = (emp_id,)
         cursor.execute(sql, val)
         row = cursor.fetchone()
@@ -109,11 +108,12 @@ def get_data():
         show_database_error("fetch", err)
         return
 
-    if row:
+    if row is not None:
+        name, dept = row
         entry_name.delete(0, "end")
         entry_dept.delete(0, "end")
-        entry_name.insert(0, row[1])
-        entry_dept.insert(0, row[2])
+        entry_name.insert(0, str(name) if name is not None else "")
+        entry_dept.insert(0, str(dept) if dept is not None else "")
     else:
         messagebox.showwarning("Fetch Status", "No data found for the provided ID")
 
@@ -123,7 +123,7 @@ def show_all_data():
         db_connection = get_db_connection()
         cursor = db_connection.cursor()
 
-        cursor.execute("SELECT * FROM empDetails")
+        cursor.execute("SELECT empID, empName, empDept FROM empDetails")
         rows = cursor.fetchall()
 
         db_connection.close()
@@ -132,8 +132,8 @@ def show_all_data():
         return
     
     listbox_data.delete(0, "end")
-    for row in rows:
-        add_data = f"{row[0]}     {row[1]}     {row[2]}"
+    for emp_id, name, dept in rows:
+        add_data = f"{emp_id}     {name}     {dept}"
         listbox_data.insert("end", add_data)
 
 def delete_data():
