@@ -30,9 +30,7 @@ On GitHub, click Code → Download ZIP and extract the ZIP file.
 
 ### 2. Install the Python packages
 
-Open a terminal in the extracted project folder.
-
-On Windows, use `python` instead of `python3` in terminal commands.
+Open a terminal in the extracted project folder. On Windows, use `python` instead of `python3` in terminal commands.
 
 Run the following command to install the Python dependencies listed in `requirements.txt`. The app uses `mysql-connector-python` to connect to MySQL and `python-dotenv` to read settings from `.env`.
 
