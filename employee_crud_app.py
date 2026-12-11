@@ -132,8 +132,10 @@ def show_all_data():
         return
     
     listbox_data.delete(0, "end")
+    id_width = max((len(str(emp_id)) for emp_id, _, _ in rows), default=0)
+    name_width = max((len(str(name)) for _, name, _ in rows), default=0)
     for emp_id, name, dept in rows:
-        add_data = f"{emp_id}     {name}     {dept}"
+        add_data = f"{emp_id!s:<{id_width}}  {name!s:<{name_width}}  {dept}"
         listbox_data.insert("end", add_data)
 
 def delete_data():
@@ -231,7 +233,7 @@ reset_btn = Button(
 )
 reset_btn.grid(row=1, column=0, columnspan=4, pady=5, padx=5)
 
-listbox_data = Listbox(window)
+listbox_data = Listbox(window, font="TkFixedFont", width=25)
 listbox_data.grid(row=0, column=2, rowspan=4, padx=10, pady=10)
 
 show_all_data()
