@@ -20,7 +20,7 @@ Before you start, make sure you have:
 
 On GitHub, click **Code → Download ZIP** and extract the ZIP file.
 
-In VS Code, choose **File → Open Folder** and open the extracted folder containing `requirements.txt`. Then choose **Terminal → New Terminal**.
+Find the extracted folder containing `requirements.txt`. This is the **project root**. Open a terminal in this folder.
 
 ### 2. Install the Python packages
 
@@ -34,7 +34,7 @@ This installs the packages that connect the app to MySQL and read the settings f
 
 ### 3. Create the database
 
-Open a MySQL client such as MySQL Workbench and connect to your server. Run the following SQL in a new query tab:
+Connect to your MySQL server using any MySQL client, such as MySQL Workbench. Run the following SQL:
 
 ```sql
 CREATE DATABASE employee;
@@ -49,7 +49,7 @@ CREATE TABLE empDetails (
 
 ### 4. Configure the database connection
 
-In VS Code, create a file named `.env` in the project root.
+Create a plain text file named `.env` in the project root.
 
 Copy the following settings into `.env`:
 
