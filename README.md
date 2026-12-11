@@ -28,13 +28,13 @@ Before you start, make sure you have:
 
 On GitHub, click Code → Download ZIP and extract the ZIP file.
 
-Find the extracted folder containing `requirements.txt`. This is the project root. Open a terminal in this folder.
-
 ### 2. Install the Python packages
 
-On Windows, use `python` instead of `python3` in both terminal commands.
+Open a terminal in the extracted project folder. This is the project root.
 
-Run the following command from the project root to install the Python packages listed in `requirements.txt`. The app uses these packages to connect to MySQL and read settings from `.env`.
+On Windows, use `python` instead of `python3` in terminal commands.
+
+Run the following command to install the Python packages listed in `requirements.txt`. The app uses these packages to connect to MySQL and read settings from `.env`.
 
 ```bash
 python3 -m pip install -r requirements.txt
