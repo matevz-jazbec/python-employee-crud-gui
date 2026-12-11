@@ -34,11 +34,11 @@ Find the extracted folder containing `requirements.txt`. This is the project roo
 
 On Windows, use `python` instead of `python3` in both terminal commands.
 
+Run the following command from the project root to install the Python packages listed in `requirements.txt`. The app uses these packages to connect to MySQL and read settings from `.env`.
+
 ```bash
 python3 -m pip install -r requirements.txt
 ```
-
-This installs the packages that connect the app to MySQL and read the settings from `.env`.
 
 ### 3. Create the database
 
