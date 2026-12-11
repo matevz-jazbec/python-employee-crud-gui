@@ -1,80 +1,38 @@
 # Employee CRUD App
 
-This is a simple study project that demonstrates how to build a CRUD (Create, Read, Update, Delete) application in Python using Tkinter for the graphical user interface (GUI) and MySQL for database storage. The app allows you to manage employee records (ID, name, department) via a graphical interface.
+A Python desktop app for managing employee records. You can add an employee, look up a record by ID, update a name or department, and delete a record.
 
----
+I built this as a personal project to learn how to connect a Tkinter interface to a MySQL database.
 
-## Features
-- Insert a new employee
-- Update employee details
-- Fetch employee by ID
-- Delete employee
-- Reset input fields
-- View all employees
+## Setup
 
----
+You need Python 3 with Tkinter and a running MySQL server. Run the terminal commands from the project folder. On Windows, use `python` instead of `python3`.
 
-## Requirements
-- Python 3
-- MySQL server
+1. Install the Python packages.
 
----
+   ```bash
+   python3 -m pip install -r requirements.txt
+   ```
 
-## Installation
-Install the required Python packages:
+2. In your MySQL client, create the database and table.
 
-```bash
-pip install -r requirements.txt
-```
+   ```sql
+   CREATE DATABASE employee;
+   USE employee;
 
----
+   CREATE TABLE empDetails (
+       empID INT PRIMARY KEY,
+       empName VARCHAR(50),
+       empDept VARCHAR(50)
+   );
+   ```
 
-## Database Setup
-Create a database (e.g. `employee`):
+3. Copy [`.env.example`](.env.example) to `.env` in the project folder. Set `DB_USER` and `DB_PASSWD` to your MySQL credentials. The example uses `localhost` and the `employee` database.
 
-```sql
-CREATE DATABASE employee;
-USE employee;
-CREATE TABLE empDetails (
-    empID INT PRIMARY KEY,
-    empName VARCHAR(50),
-    empDept VARCHAR(50)
-);
-```
-
----
-
-## Configuration
-Database credentials are stored in a `.env` file in the project root.
-Create it from the example file:
+## Run
 
 ```bash
-cp .env.example .env
+python3 employee_crud_app.py
 ```
 
-Then update `.env` with your MySQL credentials:
-
-```
-DB_HOST=localhost
-DB_USER=your_user
-DB_PASSWD=your_password
-DB_DATABASE=employee
-```
-
----
-
-## Run the App
-Start the program with:
-
-```bash
-python3 employee_crud_app.py   # macOS / Linux
-python employee_crud_app.py    # Windows
-```
-
-The GUI will open and you can begin managing employee records.
-
----
-
-## Notes
-This is a basic educational project for learning Python, Tkinter, and MySQL integration. It is not optimized for production use.
-Make sure to run the script from the same folder where the `.env` file is located, otherwise the database connection may not work.
+In a new database, try entering `101`, `Ana Novak` and `Sales`, then click **Insert**. The record appears in the list. Enter `101` and click **Fetch** to load it back into the form.
