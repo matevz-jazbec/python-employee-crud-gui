@@ -6,11 +6,11 @@ I built this as a personal project to learn how to connect a Tkinter interface t
 
 ## Features
 
-- **Insert** – Add a new employee record.
-- **Update** – Update an employee’s name or department.
-- **Fetch** – Retrieve an employee record by ID.
-- **Delete** – Delete an employee record by ID.
-- **Reset** – Clear all input fields without affecting stored records.
+- Insert – Add a new employee record.
+- Update – Update an employee’s name or department.
+- Fetch – Retrieve an employee record by ID.
+- Delete – Delete an employee record by ID.
+- Reset – Clear all input fields without affecting stored records.
 
 <img src="docs/employee-crud.webp" alt="Employee CRUD App showing record 102 in the form alongside the employee list" width="600">
 
@@ -18,17 +18,17 @@ I built this as a personal project to learn how to connect a Tkinter interface t
 
 Before you start, make sure you have:
 
-- [Python 3](https://www.python.org/downloads/) with Tkinter for the graphical interface.
-- [MySQL Server](https://dev.mysql.com/downloads/mysql/) installed and running on your computer.
+- Python 3 with Tkinter for the graphical interface.
+- MySQL Server installed and running on your computer.
 - A MySQL account that can create databases and tables. You’ll need its username and password.
 
 ## Installation and setup
 
 ### 1. Download the project
 
-On GitHub, click **Code → Download ZIP** and extract the ZIP file.
+On GitHub, click Code → Download ZIP and extract the ZIP file.
 
-Find the extracted folder containing `requirements.txt`. This is the **project root**. Open a terminal in this folder.
+Find the extracted folder containing `requirements.txt`. This is the project root. Open a terminal in this folder.
 
 ### 2. Install the Python packages
 
@@ -88,4 +88,4 @@ The new database starts empty. To add your first employee, enter:
 | Employee Name | Ana Novak |
 | Employee Dept | Sales |
 
-Click **Insert**. The record appears in the list. Enter `101` and click **Fetch** to load it back into the form.
+Click Insert. The record appears in the list. Enter `101` and click Fetch to load it back into the form.
