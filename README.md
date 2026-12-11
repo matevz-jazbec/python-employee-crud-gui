@@ -64,7 +64,7 @@ Replace `your_user` and `your_password` with your MySQL username and password, t
 
 ## Run the application
 
-With MySQL running, return to the same terminal and run:
+Make sure MySQL Server is running. In your terminal, run the following command from the project root:
 
 ```bash
 python3 employee_crud_app.py
