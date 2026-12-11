@@ -2,7 +2,7 @@
 
 A Python desktop app for managing employee records. You can add an employee, look up a record by ID, update a name or department, and delete a record.
 
-I built this as a personal project to practice writing SQL queries and connecting a Tkinter interface to a MySQL database.
+I built this as a personal project to learn how to connect a Tkinter interface to a MySQL database.
 
 <img src="docs/employee-crud.webp" alt="Employee CRUD App showing record 102 in the form alongside the employee list" width="600">
 
