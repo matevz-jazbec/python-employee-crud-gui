@@ -110,3 +110,7 @@ The new database starts empty. To add your first employee, enter:
 </table>
 
 Click Insert. The record appears in the list. Enter `101` and click Fetch to load it back into the form.
+
+## Note
+
+I used AI tools to help revise the code and documentation for this project.
